@@ -14,7 +14,8 @@ export const LocationContext = createContext<LocationContextType | undefined>(un
 
 export function LocationProvider({ children }: { children: React.ReactNode }) {
   const [activeBranchId, setActiveBranchId] = useState<BranchId | null>(() => {
-    return (localStorage.getItem('selectedBranch') as BranchId) || null;
+    const saved = localStorage.getItem('selectedBranch') as BranchId | null;
+    return saved && saved in branchData ? saved : null;
   });
 
   useEffect(() => {

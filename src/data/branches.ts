@@ -1,4 +1,4 @@
-export type BranchId = 'akota' | 'alkapuri';
+export type BranchId = 'akota' | 'alkapuri' | 'alkapuri_3';
 
 export interface PricingPlan {
   type: string;
@@ -89,6 +89,48 @@ export const branchData: Record<BranchId, Branch> = {
       { type: 'Starting From', price: '₹4,500', popular: false },
       { type: '3 Sharing AC', price: '₹6,000', popular: false },
       { type: '2 Sharing AC', price: '₹7,500', popular: true }
+    ],
+    amenities: [
+      { title: 'Air Conditioned Rooms' },
+      { title: 'Refrigerator' },
+      { title: 'Fully Automatic Washing Machine' },
+      { title: 'RO Drinking Water' },
+      { title: '24×7 Hot Water (Geyser)' },
+      { title: 'High-Speed Wi-Fi' },
+      { title: '24×7 CCTV Security' },
+      { title: 'Modern Modular Kitchen' },
+      { title: 'Gas Stove Facility' },
+      { title: 'Comfortable Personal Bed' },
+      { title: 'Individual Locker' },
+      { title: 'Attached Bathroom & Private Balcony' },
+      { title: 'Daily Housekeeping & Cleaning' },
+      { title: 'Electricity Included (AC charged separately)' }
+    ]
+  },
+  alkapuri_3: {
+    id: 'alkapuri_3',
+    name: 'RADHE SHYAM PG',
+    subtitle: 'Alkapuri, Vadodara',
+    forWhom: 'Girls & Boys',
+    address: 'Punam Apartment, Near Mahalaxmi Provision Store, Alkapuri, Vadodara, Gujarat – 390007, India',
+    phone: '919316698524',
+    displayPhone: '+91 93166 98524',
+    email: 'radheshyampg7070@gmail.com',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Punam+Apartment+Near+Mahalaxmi+Provision+Store+Alkapuri+Vadodara+Gujarat+390007+India',
+    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Punam%20Apartment,%20Near%20Mahalaxmi%20Provision%20Store,%20Alkapuri,%20Vadodara,%20Gujarat%20390007,%20India+(Radhe%20Shyam%20PG)&t=&z=17&ie=UTF8&iwloc=B&output=embed',
+    description: 'Radhe Shyam PG is a premium PG in Alkapuri, Vadodara, offering a safe, comfortable, and well-maintained stay for students and working professionals.',
+    images: [
+      'https://iili.io/oRELH1p.png',
+      'https://iili.io/oREQTMv.png',
+      'https://iili.io/oREZ8mX.png',
+      'https://iili.io/oREDuPj.png',
+      'https://iili.io/oREmHEG.png',
+      'https://iili.io/oREmSa4.png'
+    ],
+    pricing: [
+      { type: 'Starting From', price: '₹4,500', popular: false },
+      { type: '3 Sharing AC', price: '₹6,000', popular: false },
+      { type: '2 Sharing AC', price: '₹7,000', popular: true }
     ],
     amenities: [
       { title: 'Air Conditioned Rooms' },

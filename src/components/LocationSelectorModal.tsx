@@ -15,15 +15,15 @@ export default function LocationSelectorModal() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.95 }}
-          className="bg-white rounded-3xl p-6 sm:p-10 max-w-4xl w-full shadow-2xl relative overflow-hidden"
+          className="bg-white rounded-3xl p-6 sm:p-10 max-w-6xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative"
         >
           <div className="text-center mb-8 sm:mb-12">
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-violet-900 mb-4">Welcome to Radhe Shyam PG</h2>
             <p className="text-gray-600 text-lg">Please select your preferred location to continue</p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-            {(['alkapuri', 'akota'] as BranchId[]).map((id) => {
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+            {(['alkapuri', 'akota', 'alkapuri_3'] as BranchId[]).map((id) => {
               const branch = branchData[id];
               return (
                 <button
