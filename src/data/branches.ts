@@ -37,8 +37,8 @@ export const branchData: Record<BranchId, Branch> = {
     phone: '919316698524',
     displayPhone: '+91 93166 98524',
     email: 'radhesyampg7373@gmail.com',
-    mapUrl: 'https://www.google.com/maps/place/Radhe+Shyam+Pg/data=!4m2!3m1!1s0x0:0xf331343bedc97d9b?sa=X&ved=1t:2428&hl=en-US&ictx=111',
-    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Silver%20Square,%20apartments,%20Shree%20Nagar%20Society,%20Akota,%20Vadodara+(Radhe%20Shyam%20PG)&t=&z=15&ie=UTF8&iwloc=B&output=embed',
+    mapUrl: 'https://maps.app.goo.gl/VuG2tFewXt4FhZma6?g_st=ac',
+    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Radhe%20Shyam%20PG%20and%20hostel,%20Silver%20Square,%20apartments,%20Shree%20Nagar%20Society,%20Purushottam%20Nagar,%20Akota,%20Vadodara,%20Gujarat%20390007&t=&z=17&ie=UTF8&iwloc=B&output=embed',
     description: 'Premium Paying Guest accommodation for Girls & Boys focusing on safety, comfort, and community. Your home away from home.',
     images: [
       'https://iili.io/CNTshBV.png',
@@ -74,8 +74,8 @@ export const branchData: Record<BranchId, Branch> = {
     phone: '919316698524',
     displayPhone: '+91 93166 98524',
     email: 'radheshyampg7070@gmail.com',
-    mapUrl: 'https://www.google.com/maps/search/?api=1&query=VIP+Apartment+Near+Genda+Circle+Atmajyoti+Asaram+Road+Ellora+Park+Vadodara+390023',
-    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=VIP%20Apartment,%20Near%20Genda%20Circle,%20Atmajyoti%20Asaram%20Road,%20Ellora%20Park,%20Vadodara,%20Gujarat%20390023+(Radhe%20Shyam%20PG)&t=&z=17&ie=UTF8&iwloc=B&output=embed',
+    mapUrl: 'https://maps.app.goo.gl/a1YJJc8S5VQoitNj8?g_st=ac',
+    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Radhe%20Shyam%20pg,%20Vip%20apartment,%20Aatmajyoti%20Ashram%20Rd,%20near%20Genda%20cricle,%20Odhavpura,%20Ellora%20Park,%20Hari%20Nagar,%20Vadodara,%20Gujarat%20390023&t=&z=17&ie=UTF8&iwloc=B&output=embed',
     description: 'Radhe Shyam PG is a premium PG in Ellora Park, Vadodara, offering a safe, comfortable, and well-maintained stay for students and working professionals.',
     images: [
       'https://iili.io/Cv48mqg.jpg',
@@ -116,8 +116,8 @@ export const branchData: Record<BranchId, Branch> = {
     phone: '919316698524',
     displayPhone: '+91 93166 98524',
     email: 'radheshyampg7070@gmail.com',
-    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Punam+Apartment+Near+Mahalaxmi+Provision+Store+Alkapuri+Vadodara+Gujarat+390007+India',
-    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Punam%20Apartment,%20Near%20Mahalaxmi%20Provision%20Store,%20Alkapuri,%20Vadodara,%20Gujarat%20390007,%20India+(Radhe%20Shyam%20PG)&t=&z=17&ie=UTF8&iwloc=B&output=embed',
+    mapUrl: 'https://maps.app.goo.gl/8gdZD3G95fZkp9Ks6?g_st=ac',
+    mapEmbedUrl: 'https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Radhe%20shyam%20pg%20in%20alkapuri,%20Punam%20apartment,%20nr.%20Mahalaxmi%20provision%20store,%20Alkapuri,%20Vadodara,%20Gujarat%20390007&t=&z=17&ie=UTF8&iwloc=B&output=embed',
     description: 'Radhe Shyam PG is a premium PG in Alkapuri, Vadodara, offering a safe, comfortable, and well-maintained stay for students and working professionals.',
     images: [
       'https://iili.io/oRELH1p.png',
